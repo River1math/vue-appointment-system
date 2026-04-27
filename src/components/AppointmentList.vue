@@ -1,7 +1,7 @@
 <template>
   <div>
     <div v-if="appointments.length === 0" class="empty-state">
-      No appointments found. Please create one first.
+      没有预约,赶紧预约吧！
     </div>
 
     <ul v-else class="list">
@@ -32,11 +32,11 @@
 
         <div class="item-actions">
           <button class="toggle-btn" @click="$emit('toggle-status', appointment.id)">
-            {{ appointment.completed ? 'Mark as Pending' : 'Mark as Completed' }}
+            {{ appointment.completed ? '标为预约中' : '标为已完成' }}
           </button>
 
           <button class="delete-btn" @click="$emit('delete-appointment', appointment.id)">
-            Delete
+            删除
           </button>
         </div>
       </li>

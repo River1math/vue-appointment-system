@@ -2,7 +2,7 @@
   <form class="form" @submit.prevent="handleSubmit">
     <div class="grid">
       <div class="form-control">
-        <label for="name">Customer Name</label>
+        <label for="name">客户姓名 Customer Name </label>
         <input
           id="name"
           type="text"
@@ -13,7 +13,7 @@
       </div>
 
       <div class="form-control">
-        <label for="phone">Phone</label>
+        <label for="phone">电话 Phone</label>
         <input
           id="phone"
           type="text"
@@ -24,32 +24,32 @@
       </div>
 
       <div class="form-control">
-        <label for="date">Date</label>
+        <label for="date">预约日期 Date</label>
         <input id="date" type="date" v-model="form.date" />
         <p v-if="errors.date" class="error">{{ errors.date }}</p>
       </div>
 
       <div class="form-control">
-        <label for="time">Time</label>
+        <label for="time">时间 Time</label>
         <input id="time" type="time" v-model="form.time" />
         <p v-if="errors.time" class="error">{{ errors.time }}</p>
       </div>
 
       <div class="form-control">
-        <label for="service">Service</label>
+        <label for="service">预约项目 Service</label>
         <select id="service" v-model="form.service">
-          <option value="">Please choose a service</option>
-          <option value="Haircut">Haircut</option>
-          <option value="Consultation">Consultation</option>
-          <option value="Dental Check">Dental Check</option>
-          <option value="Nail Care">Nail Care</option>
-          <option value="Massage">Massage</option>
+          <option value="">请选择项目</option>
+          <option value="Haircut">理发</option>
+          <option value="Consultation">咨询</option>
+          <option value="Dental Check">牙齿检查</option>
+          <option value="Nail Care">美甲</option>
+          <option value="Massage">按摩</option>
         </select>
         <p v-if="errors.service" class="error">{{ errors.service }}</p>
       </div>
 
       <div class="form-control">
-        <label for="note">Note</label>
+        <label for="note">备注 Note</label>
         <input
           id="note"
           type="text"
@@ -60,8 +60,8 @@
     </div>
 
     <div class="actions">
-      <button type="submit">Add Appointment</button>
-      <button type="button" class="secondary" @click="resetForm">Reset</button>
+      <button type="submit">预约</button>
+      <button type="button" class="secondary" @click="resetForm">重置</button>
     </div>
   </form>
 </template>

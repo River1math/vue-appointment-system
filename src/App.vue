@@ -1,9 +1,10 @@
 <template>
   <div class="page">
     <header class="hero">
-      <h1>Appointment Booking System</h1>
+      <h2>Appointment Booking System</h2>
+      <h1>服务预订系统</h1>
       <p class="subtitle">
-        A beginner-friendly Vue 3 project with form handling, list rendering,
+        A Vue 3 project with form handling, list rendering,
         filtering, localStorage, props, emits, and computed logic.
       </p>
     </header>
@@ -17,20 +18,20 @@
       <section class="card">
         <div class="top-row">
           <div>
-            <h2>Appointments</h2>
+            <h2>预约情况</h2>
             <p class="muted">
-              Total: {{ appointments.length }} |
-              Pending: {{ pendingCount }} |
-              Completed: {{ completedCount }}
+              全部: {{ appointments.length }} |
+              预约中: {{ pendingCount }} |
+              已完成: {{ completedCount }}
             </p>
           </div>
 
           <div class="filter-box">
             <label for="filter">Filter:</label>
             <select id="filter" v-model="filterStatus">
-              <option value="all">All</option>
-              <option value="pending">Pending</option>
-              <option value="completed">Completed</option>
+              <option value="all">全部</option>
+              <option value="pending">预约中</option>
+              <option value="completed">已完成</option>
             </select>
           </div>
         </div>
